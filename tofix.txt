@@ -1,0 +1,6 @@
+TO FIX
+
+- makefile
+- file names
+- organize
+- readme
